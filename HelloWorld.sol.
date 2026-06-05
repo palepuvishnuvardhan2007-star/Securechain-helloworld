@@ -1,0 +1,26 @@
+# Securechain-helloworld
+Hello world smart contract deployed on secure chain mainnet using remix ide
+
+# SecureChain Hello World Smart Contract
+
+This project demonstrates the compilation and live deployment of a basic "Hello World" smart contract on the *SecureChain Mainnet (Chain ID: 34)* using Remix IDE and MetaMask.
+
+## Deployment Details
+
+- *Network Name:* SecureChain Mainnet
+- *Chain ID:* 34
+- *Contract Address:* 0x7EF2e0048f5bAeDe046f6BF797943daF4ED8CB47
+- *Compiler Version:* Solidity 0.8.x (remix vm)
+
+## Verified Blockchain Explorer Links
+
+- *Live Contract View:* [Click here to view on Explorer](https://explorer.securechain.ai/address/0x7EF2e0048f5bAeDe046f6BF797943daF4ED8CB47)
+- *Deployment Transaction:* [Click here to view Tx Hash](https://explorer.securechain.ai/tx/0x7EF2e0048f5bAeDe046f6BF797943daF4ED8CB47)
+
+## How to Interact (Remix IDE)
+1. Open [Remix IDE](https://remix.ethereum.org/).
+2. Load the HelloWorld.sol file.
+3. Set your MetaMask network to *SecureChain Mainnet*.
+4. In the Deploy tab, select *Injected Provider - MetaMask*.
+5. Paste the Contract Address into the *0x7EF2e0048f5bAeDe046f6BF797943daF4ED8CB47* field to load and interact with the deployed instance.
+6.
